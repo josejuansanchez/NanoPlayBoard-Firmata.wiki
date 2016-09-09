@@ -6,9 +6,6 @@
 There are two types of MIDI messages: **channel** and **system** messages.
 ![](http://cs.uccs.edu/~cs525/midi/midimsg2.jpg)
 
-* http://firmata.org
-* [Documentation of the Firmata protocol](https://github.com/firmata/protocol)
-
 ### Firmata microcontroller platform implementations
 * https://github.com/firmata/arduino
 
