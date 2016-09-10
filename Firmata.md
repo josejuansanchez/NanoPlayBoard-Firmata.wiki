@@ -1,6 +1,7 @@
 * http://firmata.org
 * [Firmata Protocol](https://github.com/firmata/protocol/blob/master/protocol.md).
 * [Firmata firmware for Arduino](https://github.com/firmata/arduino).
+* [Firmata](https://aprendiendoarduino.wordpress.com/2016/03/06/firmata/). Blog Aprendiendo Arduino.
 
 ## MIDI Messages
 There are two types of MIDI messages: **channel** and **system** messages.
